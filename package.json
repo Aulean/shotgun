@@ -1,0 +1,35 @@
+{
+  "name": "shotgun",
+  "version": "1.0.0",
+  "description": "A monorepo with Bun Hono backend and Bun React frontend with TanStack Router",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "bun run --parallel dev:backend dev:frontend",
+    "dev:backend": "bun run --cwd backend dev",
+    "dev:frontend": "bun run --cwd frontend dev",
+    "build": "bun run build:backend && bun run build:frontend",
+    "build:backend": "bun run --cwd backend build",
+    "build:frontend": "bun run --cwd frontend build",
+    "start": "bun run --cwd backend start",
+    "clean": "bun run clean:backend && bun run clean:frontend",
+    "clean:backend": "bun run --cwd backend clean",
+    "clean:frontend": "bun run --cwd frontend clean",
+    "install:all": "bun install"
+  },
+  "keywords": ["monorepo", "hono", "react", "bun", "tanstack-router", "vite"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}

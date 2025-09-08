@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch index.ts",
+    "start": "bun run index.ts",
+    "build": "bun build index.ts --outdir ./dist --target bun",
+    "clean": "bunx rimraf dist node_modules"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@ai-sdk/azure": "^2.0.25",
+    "@google/genai": "^1.17.0",
+    "@supabase/supabase-js": "^2",
+    "ai": "^5.0.35",
+    "hono": "^4.9.6",
+    "zod": "^3.24.2"
+  }
+}
